@@ -1,6 +1,6 @@
 # Rei Desktop Pet | 绫波丽桌面宠物
 
-**EVA Desktop Pets Series** · [Asuka](https://github.com/waynewayne893/asuka-desktop-pet) · [Rei](https://github.com/waynewayne893/rei-desktop-pet)
+**EVA Desktop Pets Series** · [Asuka](https://github.com/waynewayne893/asuka-desktop-pet) · [Rei](https://github.com/waynewayne893/rei-desktop-pet) · [DSH Desktop Pet](https://github.com/waynewayne893/DSH-Desktop-Pet)
 
 **A multi-variant, unofficial EVA-inspired desktop pet engineering project for Codex Desktop Pets.**
 
@@ -48,7 +48,7 @@ Per-state three-form GIFs already on `main`: [`07_QA验收/P4-B/comparison-gifs/
 
 Use a different folder per pet id; do not overwrite other pets. 下载 Release 中对应的 zip，解压后把宠物文件夹放进上述目录，在 Codex 桌面版“设置 → Pets”刷新并选择即可。
 
-Sister project: [asuka-desktop-pet](https://github.com/waynewayne893/asuka-desktop-pet) and its [asuka-summer-v1.0 Release](https://github.com/waynewayne893/asuka-desktop-pet/releases/tag/asuka-summer-v1.0).
+Sister project: [asuka-desktop-pet](https://github.com/waynewayne893/asuka-desktop-pet) and its [asuka-summer-v1.0 Release](https://github.com/waynewayne893/asuka-desktop-pet/releases/tag/asuka-summer-v1.0). All three Rei outfits are also bundled as skins in the [DSH Desktop Pet](https://github.com/waynewayne893/DSH-Desktop-Pet) engine. 三套绫波丽也已作为皮肤内置于 DSH Desktop Pet 桌宠引擎。
 
 > **Disclaimer / 声明：** Unofficial fan work. The character and franchise belong to their respective rights holders; this is not an official product and is not affiliated with or endorsed by them or OpenAI. The Release is provided as-is for personal, non-commercial use and is **not** a license or rights clearance. 非官方粉丝作品，角色及相关权利归其权利人所有；Release 仅供个人非商业使用，不构成授权。
 
@@ -112,7 +112,11 @@ The [Asuka Desktop Pet project](https://github.com/waynewayne893/asuka-desktop-p
 
 ## Rights and release scope / 权利与发布范围
 
-This is an unofficial fan project, not affiliated with or endorsed by the EVA rights holders or OpenAI. Character designs, franchise names and trademarks remain subject to their respective owners' rights. This is not an official product.
+**Unofficial, fan-made, non-commercial.** Neon Genesis Evangelion characters, names, designs and trademarks belong to their respective rights holders (khara, Inc., GAINAX and other licensors). This project is not affiliated with, endorsed by or sponsored by them or OpenAI. Rights have **not** been cleared; nothing here is a license to the character material.
+
+**非官方粉丝自制作品，非商业用途。** 《新世纪福音战士》角色、名称、设计及商标归其各自权利人所有（khara、GAINAX 及其他授权方）。本项目与上述权利人、OpenAI 均无关联，也未获其认可或赞助。素材权利**未经核实**，本仓库不授予任何角色素材的许可。
+
+**Takedown / 下架：** If you are a rights holder and want any content removed, please [open an issue](https://github.com/waynewayne893/rei-desktop-pet/issues) or contact [@waynewayne893](https://github.com/waynewayne893) on GitHub — the owner will promptly remove the affected content upon receiving the notice. 权利人如需下架，请[提交 issue](https://github.com/waynewayne893/rei-desktop-pet/issues) 或通过 GitHub 联系 [@waynewayne893](https://github.com/waynewayne893)，收到下架通知后将及时下架相关内容。
 
 当前仓库公开可见，但公开可见不等于已经完成授权审查、开源许可或公开发行。当前 main 未发现仓库级 LICENSE，不能据此推定工具或素材获准再分发；详见 [ASSET_RIGHTS.md](ASSET_RIGHTS.md)。其中 **绫波丽桌宠 V1.0** 的 [Release](https://github.com/waynewayne893/rei-desktop-pet/releases/tag/rei-v1.0) 是仓库所有者在知晓权利风险后于 2026-11-28 明确决定发布的，素材权利**仍未核实**，该 Release 不构成授权；相关素材存在被权利人要求下架的风险。
 
